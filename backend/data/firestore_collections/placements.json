@@ -1,0 +1,128 @@
+{
+  "PLC_6006_2024": {
+    "id": "PLC_6006_2024",
+    "college_code": "6006",
+    "branch": "All",
+    "average_package": 14.8,
+    "highest_package": 50.5,
+    "placement_percentage": 89.5,
+    "placement_year": 2024
+  },
+  "PLC_3012_2024": {
+    "id": "PLC_3012_2024",
+    "college_code": "3012",
+    "branch": "All",
+    "average_package": 15.2,
+    "highest_package": 54.0,
+    "placement_percentage": 91.0,
+    "placement_year": 2024
+  },
+  "PLC_3014_2024": {
+    "id": "PLC_3014_2024",
+    "college_code": "3014",
+    "branch": "All",
+    "average_package": 15.0,
+    "highest_package": 44.0,
+    "placement_percentage": 93.2,
+    "placement_year": 2024
+  },
+  "PLC_6271_2024": {
+    "id": "PLC_6271_2024",
+    "college_code": "6271",
+    "branch": "All",
+    "average_package": 12.8,
+    "highest_package": 42.0,
+    "placement_percentage": 92.0,
+    "placement_year": 2024
+  },
+  "PLC_6276_2024": {
+    "id": "PLC_6276_2024",
+    "college_code": "6276",
+    "branch": "All",
+    "average_package": 9.8,
+    "highest_package": 33.0,
+    "placement_percentage": 86.0,
+    "placement_year": 2024
+  },
+  "PLC_3199_2024": {
+    "id": "PLC_3199_2024",
+    "college_code": "3199",
+    "branch": "All",
+    "average_package": 11.2,
+    "highest_package": 36.0,
+    "placement_percentage": 88.5,
+    "placement_year": 2024
+  },
+  "PLC_6175_2024": {
+    "id": "PLC_6175_2024",
+    "college_code": "6175",
+    "branch": "All",
+    "average_package": 7.8,
+    "highest_package": 32.0,
+    "placement_percentage": 85.0,
+    "placement_year": 2024
+  },
+  "PLC_6284_2024": {
+    "id": "PLC_6284_2024",
+    "college_code": "6284",
+    "branch": "All",
+    "average_package": 8.9,
+    "highest_package": 34.0,
+    "placement_percentage": 87.0,
+    "placement_year": 2024
+  },
+  "PLC_6273_2024": {
+    "id": "PLC_6273_2024",
+    "college_code": "6273",
+    "branch": "All",
+    "average_package": 10.5,
+    "highest_package": 43.0,
+    "placement_percentage": 90.0,
+    "placement_year": 2024
+  },
+  "PLC_6007_2024": {
+    "id": "PLC_6007_2024",
+    "college_code": "6007",
+    "branch": "All",
+    "average_package": 6.2,
+    "highest_package": 18.0,
+    "placement_percentage": 78.0,
+    "placement_year": 2024
+  },
+  "PLC_1002_2024": {
+    "id": "PLC_1002_2024",
+    "college_code": "1002",
+    "branch": "All",
+    "average_package": 5.8,
+    "highest_package": 15.0,
+    "placement_percentage": 74.0,
+    "placement_year": 2024
+  },
+  "PLC_2008_2024": {
+    "id": "PLC_2008_2024",
+    "college_code": "2008",
+    "branch": "All",
+    "average_package": 5.9,
+    "highest_package": 16.5,
+    "placement_percentage": 76.0,
+    "placement_year": 2024
+  },
+  "PLC_4115_2024": {
+    "id": "PLC_4115_2024",
+    "college_code": "4115",
+    "branch": "All",
+    "average_package": 7.5,
+    "highest_package": 25.0,
+    "placement_percentage": 82.0,
+    "placement_year": 2024
+  },
+  "PLC_5121_2024": {
+    "id": "PLC_5121_2024",
+    "college_code": "5121",
+    "branch": "All",
+    "average_package": 6.5,
+    "highest_package": 20.0,
+    "placement_percentage": 79.0,
+    "placement_year": 2024
+  }
+}

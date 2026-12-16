@@ -1,0 +1,183 @@
+{
+  "CAP-2024-CE7D97": {
+    "id": "CAP-2024-CE7D97",
+    "list_id": "CAP-2024-CE7D97",
+    "student_details": {
+      "student_name": "Pooja Patil",
+      "percentile": 97.2,
+      "category": "OBC",
+      "gender": "Female",
+      "region": "Mumbai",
+      "preferred_branches": [
+        "Computer Engineering"
+      ],
+      "cap_round": "Round 1",
+      "admission_year": 2024,
+      "max_annual_fees": null,
+      "focus_preference": "Balanced"
+    },
+    "colleges": [],
+    "recommendation_weights": {
+      "cutoff_weight": 0.5,
+      "nirf_weight": 0.2,
+      "placement_weight": 0.3,
+      "near_cutoff_range": 2.0
+    },
+    "version_number": 1,
+    "publication_status": "Unpublished",
+    "created_by": "9322092791",
+    "created_by_name": "Super Administrator",
+    "created_date": "2026-09-29T15:05:34.309565+00:00",
+    "updated_date": "2026-09-29T15:05:34.408323+00:00",
+    "publication_history": [
+      {
+        "action": "CREATED",
+        "by_user_id": "9322092791",
+        "by_user_name": "Super Administrator",
+        "timestamp": "2026-09-29T15:05:34.309565+00:00",
+        "notes": "Verified candidate details"
+      },
+      {
+        "action": "PUBLISH",
+        "by_user_id": "9322092791",
+        "by_user_name": "Super Administrator",
+        "timestamp": "2026-09-29T15:05:34.370190+00:00",
+        "notes": "Approved for student"
+      },
+      {
+        "action": "UNPUBLISH",
+        "by_user_id": "9322092791",
+        "by_user_name": "Super Administrator",
+        "timestamp": "2026-09-29T15:05:34.408323+00:00",
+        "notes": "Correction requested"
+      }
+    ]
+  },
+  "CAP-2024-ED6BA5": {
+    "id": "CAP-2024-ED6BA5",
+    "list_id": "CAP-2024-ED6BA5",
+    "student_details": {
+      "student_name": "Pooja Patil",
+      "percentile": 97.2,
+      "category": "OBC",
+      "gender": "Female",
+      "region": "Mumbai",
+      "preferred_branches": [
+        "Computer Engineering"
+      ],
+      "cap_round": "Round 1",
+      "admission_year": 2024,
+      "max_annual_fees": null,
+      "focus_preference": "Balanced"
+    },
+    "colleges": [
+      {
+        "id": "3012_Com_OBC",
+        "college_code": "3012",
+        "college_name": "Veermata Jijabai Technological Institute (VJTI), Mumbai",
+        "university": "Mumbai University",
+        "branch": "Computer Engineering",
+        "region": "Mumbai",
+        "location": "Matunga, Mumbai",
+        "historical_cutoff": 97.78,
+        "seat_type_matched": "LOBCS",
+        "nirf_rank": 85,
+        "ranking_year": 2024,
+        "nirf_score": 74.5,
+        "average_package": 15.2,
+        "placement_percentage": 91.0,
+        "placement_year": 2024,
+        "placement_score": 82.75,
+        "annual_fees": 85000.0,
+        "cutoff_score": 93.04,
+        "overall_score": 86.25,
+        "compatibility": "Near historical cutoff",
+        "official_website": "https://www.vjti.ac.in",
+        "order_index": 1
+      },
+      {
+        "id": "3014_Com_OBC",
+        "college_code": "3014",
+        "college_name": "Sardar Patel Institute of Technology (SPIT), Mumbai",
+        "university": "Mumbai University",
+        "branch": "Computer Engineering",
+        "region": "Mumbai",
+        "location": "Andheri West, Mumbai",
+        "historical_cutoff": 97.62,
+        "seat_type_matched": "LOBCS",
+        "nirf_rank": 125,
+        "ranking_year": 2024,
+        "nirf_score": 65.0,
+        "average_package": 15.0,
+        "placement_percentage": 93.2,
+        "placement_year": 2024,
+        "placement_score": 83.19,
+        "annual_fees": 172000.0,
+        "cutoff_score": 94.96,
+        "overall_score": 85.44,
+        "compatibility": "Near historical cutoff",
+        "official_website": "https://www.spit.ac.in",
+        "order_index": 2
+      },
+      {
+        "id": "3199_Com_OBC",
+        "college_code": "3199",
+        "college_name": "Dwarkadas J. Sanghvi College of Engineering (DJSCE), Mumbai",
+        "university": "Mumbai University",
+        "branch": "Computer Engineering",
+        "region": "Mumbai",
+        "location": "Vile Parle West, Mumbai",
+        "historical_cutoff": 96.5,
+        "seat_type_matched": "LOBCS",
+        "nirf_rank": 180,
+        "ranking_year": 2024,
+        "nirf_score": 54.0,
+        "average_package": 11.2,
+        "placement_percentage": 88.5,
+        "placement_year": 2024,
+        "placement_score": 70.62,
+        "annual_fees": 215000.0,
+        "cutoff_score": 98.25,
+        "overall_score": 81.11,
+        "compatibility": "Near historical cutoff",
+        "official_website": "https://www.djsce.ac.in",
+        "order_index": 3
+      }
+    ],
+    "recommendation_weights": {
+      "cutoff_weight": 0.5,
+      "nirf_weight": 0.2,
+      "placement_weight": 0.3,
+      "near_cutoff_range": 2.0
+    },
+    "version_number": 1,
+    "publication_status": "Unpublished",
+    "created_by": "9322092791",
+    "created_by_name": "Super Administrator",
+    "created_date": "2026-09-29T15:13:33.336846+00:00",
+    "updated_date": "2026-09-29T15:13:33.444660+00:00",
+    "publication_history": [
+      {
+        "action": "CREATED",
+        "by_user_id": "9322092791",
+        "by_user_name": "Super Administrator",
+        "timestamp": "2026-09-29T15:13:33.336846+00:00",
+        "notes": "Verified candidate details"
+      },
+      {
+        "action": "PUBLISH",
+        "by_user_id": "9322092791",
+        "by_user_name": "Super Administrator",
+        "timestamp": "2026-09-29T15:13:33.397137+00:00",
+        "notes": "Approved for student"
+      },
+      {
+        "action": "UNPUBLISH",
+        "by_user_id": "9322092791",
+        "by_user_name": "Super Administrator",
+        "timestamp": "2026-09-29T15:13:33.444660+00:00",
+        "notes": "Correction requested"
+      }
+    ]
+  }
+}

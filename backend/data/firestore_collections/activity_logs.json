@@ -1,0 +1,327 @@
+{
+  "LOG-b29c73068f": {
+    "id": "LOG-b29c73068f",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:05:30.324761+00:00"
+  },
+  "LOG-9166635aaa": {
+    "id": "LOG-9166635aaa",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:05:30.729917+00:00"
+  },
+  "LOG-983239e042": {
+    "id": "LOG-983239e042",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "PASSWORD_CHANGE",
+    "related_id": null,
+    "details": "Password changed successfully",
+    "timestamp": "2026-09-29T15:05:31.528033+00:00"
+  },
+  "LOG-99f985abeb": {
+    "id": "LOG-99f985abeb",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "PASSWORD_CHANGE",
+    "related_id": null,
+    "details": "Password changed successfully",
+    "timestamp": "2026-09-29T15:05:32.320370+00:00"
+  },
+  "LOG-64a5bbdc17": {
+    "id": "LOG-64a5bbdc17",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:05:32.774599+00:00"
+  },
+  "LOG-cc1b640bc3": {
+    "id": "LOG-cc1b640bc3",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:05:33.402106+00:00"
+  },
+  "LOG-21f119f288": {
+    "id": "LOG-21f119f288",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "GENERATE_LIST",
+    "related_id": null,
+    "details": {
+      "student_name": "Rohan Deshmukh",
+      "percentile": 99.65,
+      "category": "OPEN",
+      "matched_colleges_count": 0
+    },
+    "timestamp": "2026-09-29T15:05:33.422726+00:00"
+  },
+  "LOG-7d08acb5e2": {
+    "id": "LOG-7d08acb5e2",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:05:33.820786+00:00"
+  },
+  "LOG-4f66b95194": {
+    "id": "LOG-4f66b95194",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "GENERATE_LIST",
+    "related_id": null,
+    "details": {
+      "student_name": "Ananya Kulkarni",
+      "percentile": 98.4,
+      "category": "OPEN",
+      "matched_colleges_count": 0
+    },
+    "timestamp": "2026-09-29T15:05:33.855484+00:00"
+  },
+  "LOG-bb54ba9943": {
+    "id": "LOG-bb54ba9943",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:05:34.254955+00:00"
+  },
+  "LOG-76de697510": {
+    "id": "LOG-76de697510",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "GENERATE_LIST",
+    "related_id": null,
+    "details": {
+      "student_name": "Pooja Patil",
+      "percentile": 97.2,
+      "category": "OBC",
+      "matched_colleges_count": 0
+    },
+    "timestamp": "2026-09-29T15:05:34.288345+00:00"
+  },
+  "LOG-98ca2842cf": {
+    "id": "LOG-98ca2842cf",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "SAVE_LIST",
+    "related_id": "CAP-2024-CE7D97",
+    "details": {
+      "student_name": "Pooja Patil",
+      "colleges_count": 0,
+      "status": "Draft"
+    },
+    "timestamp": "2026-09-29T15:05:34.310999+00:00"
+  },
+  "LOG-d03896cf06": {
+    "id": "LOG-d03896cf06",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "PUBLISH_LIST",
+    "related_id": "CAP-2024-CE7D97",
+    "details": {
+      "status": "Published"
+    },
+    "timestamp": "2026-09-29T15:05:34.371657+00:00"
+  },
+  "LOG-3c898b23c7": {
+    "id": "LOG-3c898b23c7",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "UNPUBLISH_LIST",
+    "related_id": "CAP-2024-CE7D97",
+    "details": {
+      "status": "Unpublished"
+    },
+    "timestamp": "2026-09-29T15:05:34.409685+00:00"
+  },
+  "LOG-0213a379f8": {
+    "id": "LOG-0213a379f8",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:05:34.807048+00:00"
+  },
+  "LOG-452d325532": {
+    "id": "LOG-452d325532",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:13:29.210521+00:00"
+  },
+  "LOG-0b152e6b23": {
+    "id": "LOG-0b152e6b23",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:13:29.650854+00:00"
+  },
+  "LOG-14b5815deb": {
+    "id": "LOG-14b5815deb",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "PASSWORD_CHANGE",
+    "related_id": null,
+    "details": "Password changed successfully",
+    "timestamp": "2026-09-29T15:13:30.477201+00:00"
+  },
+  "LOG-aed0b03be2": {
+    "id": "LOG-aed0b03be2",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "PASSWORD_CHANGE",
+    "related_id": null,
+    "details": "Password changed successfully",
+    "timestamp": "2026-09-29T15:13:31.288573+00:00"
+  },
+  "LOG-fecddfad05": {
+    "id": "LOG-fecddfad05",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:13:31.728373+00:00"
+  },
+  "LOG-d0c720d3fe": {
+    "id": "LOG-d0c720d3fe",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:13:32.210622+00:00"
+  },
+  "LOG-5427fb0fc3": {
+    "id": "LOG-5427fb0fc3",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "GENERATE_LIST",
+    "related_id": null,
+    "details": {
+      "student_name": "Rohan Deshmukh",
+      "percentile": 99.65,
+      "category": "OPEN",
+      "matched_colleges_count": 5
+    },
+    "timestamp": "2026-09-29T15:13:32.315744+00:00"
+  },
+  "LOG-cb2f45ffe5": {
+    "id": "LOG-cb2f45ffe5",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:13:32.755637+00:00"
+  },
+  "LOG-f608d8ac5d": {
+    "id": "LOG-f608d8ac5d",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "GENERATE_LIST",
+    "related_id": null,
+    "details": {
+      "student_name": "Ananya Kulkarni",
+      "percentile": 98.4,
+      "category": "OPEN",
+      "matched_colleges_count": 10
+    },
+    "timestamp": "2026-09-29T15:13:32.806935+00:00"
+  },
+  "LOG-0e461d62fb": {
+    "id": "LOG-0e461d62fb",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:13:33.242293+00:00"
+  },
+  "LOG-f2747b9234": {
+    "id": "LOG-f2747b9234",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "GENERATE_LIST",
+    "related_id": null,
+    "details": {
+      "student_name": "Pooja Patil",
+      "percentile": 97.2,
+      "category": "OBC",
+      "matched_colleges_count": 3
+    },
+    "timestamp": "2026-09-29T15:13:33.301514+00:00"
+  },
+  "LOG-902c77c9c5": {
+    "id": "LOG-902c77c9c5",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "SAVE_LIST",
+    "related_id": "CAP-2024-ED6BA5",
+    "details": {
+      "student_name": "Pooja Patil",
+      "colleges_count": 3,
+      "status": "Draft"
+    },
+    "timestamp": "2026-09-29T15:13:33.340649+00:00"
+  },
+  "LOG-35eafa9198": {
+    "id": "LOG-35eafa9198",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "PUBLISH_LIST",
+    "related_id": "CAP-2024-ED6BA5",
+    "details": {
+      "status": "Published"
+    },
+    "timestamp": "2026-09-29T15:13:33.399366+00:00"
+  },
+  "LOG-0d69e2c5f9": {
+    "id": "LOG-0d69e2c5f9",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "UNPUBLISH_LIST",
+    "related_id": "CAP-2024-ED6BA5",
+    "details": {
+      "status": "Unpublished"
+    },
+    "timestamp": "2026-09-29T15:13:33.447624+00:00"
+  },
+  "LOG-7c7f5c047d": {
+    "id": "LOG-7c7f5c047d",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-09-29T15:13:33.878093+00:00"
+  },
+  "LOG-0a64c0479f": {
+    "id": "LOG-0a64c0479f",
+    "user_id": "9322092791",
+    "user_name": "Super Administrator",
+    "action": "LOGIN",
+    "related_id": null,
+    "details": "Successful portal login",
+    "timestamp": "2026-12-16T11:34:59.983480+00:00"
+  }
+}

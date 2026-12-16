@@ -1,0 +1,100 @@
+{
+  "FEE_6006_2024": {
+    "id": "FEE_6006_2024",
+    "college_code": "6006",
+    "branch": "All",
+    "annual_fee": 135000,
+    "academic_year": "2024-25"
+  },
+  "FEE_3012_2024": {
+    "id": "FEE_3012_2024",
+    "college_code": "3012",
+    "branch": "All",
+    "annual_fee": 85000,
+    "academic_year": "2024-25"
+  },
+  "FEE_3014_2024": {
+    "id": "FEE_3014_2024",
+    "college_code": "3014",
+    "branch": "All",
+    "annual_fee": 172000,
+    "academic_year": "2024-25"
+  },
+  "FEE_6271_2024": {
+    "id": "FEE_6271_2024",
+    "college_code": "6271",
+    "branch": "All",
+    "annual_fee": 110000,
+    "academic_year": "2024-25"
+  },
+  "FEE_6276_2024": {
+    "id": "FEE_6276_2024",
+    "college_code": "6276",
+    "branch": "All",
+    "annual_fee": 88000,
+    "academic_year": "2024-25"
+  },
+  "FEE_3199_2024": {
+    "id": "FEE_3199_2024",
+    "college_code": "3199",
+    "branch": "All",
+    "annual_fee": 215000,
+    "academic_year": "2024-25"
+  },
+  "FEE_6175_2024": {
+    "id": "FEE_6175_2024",
+    "college_code": "6175",
+    "branch": "All",
+    "annual_fee": 138000,
+    "academic_year": "2024-25"
+  },
+  "FEE_6284_2024": {
+    "id": "FEE_6284_2024",
+    "college_code": "6284",
+    "branch": "All",
+    "annual_fee": 185000,
+    "academic_year": "2024-25"
+  },
+  "FEE_6273_2024": {
+    "id": "FEE_6273_2024",
+    "college_code": "6273",
+    "branch": "All",
+    "annual_fee": 175000,
+    "academic_year": "2024-25"
+  },
+  "FEE_6007_2024": {
+    "id": "FEE_6007_2024",
+    "college_code": "6007",
+    "branch": "All",
+    "annual_fee": 82000,
+    "academic_year": "2024-25"
+  },
+  "FEE_1002_2024": {
+    "id": "FEE_1002_2024",
+    "college_code": "1002",
+    "branch": "All",
+    "annual_fee": 78000,
+    "academic_year": "2024-25"
+  },
+  "FEE_2008_2024": {
+    "id": "FEE_2008_2024",
+    "college_code": "2008",
+    "branch": "All",
+    "annual_fee": 80000,
+    "academic_year": "2024-25"
+  },
+  "FEE_4115_2024": {
+    "id": "FEE_4115_2024",
+    "college_code": "4115",
+    "branch": "All",
+    "annual_fee": 165000,
+    "academic_year": "2024-25"
+  },
+  "FEE_5121_2024": {
+    "id": "FEE_5121_2024",
+    "college_code": "5121",
+    "branch": "All",
+    "annual_fee": 140000,
+    "academic_year": "2024-25"
+  }
+}

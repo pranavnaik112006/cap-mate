@@ -1,0 +1,100 @@
+{
+  "RANK_6006_2024": {
+    "id": "RANK_6006_2024",
+    "college_code": "6006",
+    "nirf_rank": 73,
+    "ranking_year": 2024,
+    "nirf_score": 52.4
+  },
+  "RANK_3012_2024": {
+    "id": "RANK_3012_2024",
+    "college_code": "3012",
+    "nirf_rank": 85,
+    "ranking_year": 2024,
+    "nirf_score": 50.1
+  },
+  "RANK_3014_2024": {
+    "id": "RANK_3014_2024",
+    "college_code": "3014",
+    "nirf_rank": 125,
+    "ranking_year": 2024,
+    "nirf_score": 45.2
+  },
+  "RANK_6271_2024": {
+    "id": "RANK_6271_2024",
+    "college_code": "6271",
+    "nirf_rank": 175,
+    "ranking_year": 2024,
+    "nirf_score": 41.5
+  },
+  "RANK_6276_2024": {
+    "id": "RANK_6276_2024",
+    "college_code": "6276",
+    "nirf_rank": 205,
+    "ranking_year": 2024,
+    "nirf_score": 38.6
+  },
+  "RANK_3199_2024": {
+    "id": "RANK_3199_2024",
+    "college_code": "3199",
+    "nirf_rank": 180,
+    "ranking_year": 2024,
+    "nirf_score": 40.8
+  },
+  "RANK_6175_2024": {
+    "id": "RANK_6175_2024",
+    "college_code": "6175",
+    "nirf_rank": 220,
+    "ranking_year": 2024,
+    "nirf_score": 37.2
+  },
+  "RANK_6284_2024": {
+    "id": "RANK_6284_2024",
+    "college_code": "6284",
+    "nirf_rank": 165,
+    "ranking_year": 2024,
+    "nirf_score": 42.1
+  },
+  "RANK_6273_2024": {
+    "id": "RANK_6273_2024",
+    "college_code": "6273",
+    "nirf_rank": 230,
+    "ranking_year": 2024,
+    "nirf_score": 36.8
+  },
+  "RANK_6007_2024": {
+    "id": "RANK_6007_2024",
+    "college_code": "6007",
+    "nirf_rank": 250,
+    "ranking_year": 2024,
+    "nirf_score": 35.1
+  },
+  "RANK_1002_2024": {
+    "id": "RANK_1002_2024",
+    "college_code": "1002",
+    "nirf_rank": null,
+    "ranking_year": 2024,
+    "nirf_score": null
+  },
+  "RANK_2008_2024": {
+    "id": "RANK_2008_2024",
+    "college_code": "2008",
+    "nirf_rank": null,
+    "ranking_year": 2024,
+    "nirf_score": null
+  },
+  "RANK_4115_2024": {
+    "id": "RANK_4115_2024",
+    "college_code": "4115",
+    "nirf_rank": 150,
+    "ranking_year": 2024,
+    "nirf_score": 43.4
+  },
+  "RANK_5121_2024": {
+    "id": "RANK_5121_2024",
+    "college_code": "5121",
+    "nirf_rank": null,
+    "ranking_year": 2024,
+    "nirf_score": null
+  }
+}

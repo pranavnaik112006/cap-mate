@@ -1,0 +1,12 @@
+{
+  "global": {
+    "id": "global",
+    "cutoff_weight": 0.5,
+    "nirf_weight": 0.2,
+    "placement_weight": 0.3,
+    "near_cutoff_range": 2.0,
+    "default_admission_year": 2024,
+    "allow_operator_list_delete": false,
+    "updated_at": "2026-09-29T15:05:55.139877+00:00"
+  }
+}

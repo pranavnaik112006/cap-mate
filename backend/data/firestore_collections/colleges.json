@@ -1,0 +1,282 @@
+{
+  "6006": {
+    "college_id": "COEP_6006",
+    "college_code": "6006",
+    "college_name": "COEP Technological University, Pune",
+    "university": "Savitribai Phule Pune University",
+    "location": "Shivajinagar, Pune",
+    "cap_region": "Pune",
+    "branches": [
+      "Computer Engineering",
+      "Information Technology",
+      "Artificial Intelligence and Data Science",
+      "Electronics and Telecommunication",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Civil Engineering"
+    ],
+    "official_website": "https://www.coeptech.ac.in",
+    "autonomous": true,
+    "status": "State University / Autonomous",
+    "id": "6006"
+  },
+  "3012": {
+    "college_id": "VJTI_3012",
+    "college_code": "3012",
+    "college_name": "Veermata Jijabai Technological Institute (VJTI), Mumbai",
+    "university": "Mumbai University",
+    "location": "Matunga, Mumbai",
+    "cap_region": "Mumbai",
+    "branches": [
+      "Computer Engineering",
+      "Information Technology",
+      "Artificial Intelligence and Machine Learning",
+      "Electronics and Telecommunication",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Civil Engineering"
+    ],
+    "official_website": "https://www.vjti.ac.in",
+    "autonomous": true,
+    "status": "Government-Aided Autonomous",
+    "id": "3012"
+  },
+  "3014": {
+    "college_id": "SPIT_3014",
+    "college_code": "3014",
+    "college_name": "Sardar Patel Institute of Technology (SPIT), Mumbai",
+    "university": "Mumbai University",
+    "location": "Andheri West, Mumbai",
+    "cap_region": "Mumbai",
+    "branches": [
+      "Computer Engineering",
+      "Artificial Intelligence and Data Science",
+      "Artificial Intelligence and Machine Learning",
+      "Electronics and Telecommunication"
+    ],
+    "official_website": "https://www.spit.ac.in",
+    "autonomous": true,
+    "status": "Private Unaided Autonomous",
+    "id": "3014"
+  },
+  "6271": {
+    "college_id": "PICT_6271",
+    "college_code": "6271",
+    "college_name": "Pune Institute of Computer Technology (PICT), Pune",
+    "university": "Savitribai Phule Pune University",
+    "location": "Dhankawadi, Pune",
+    "cap_region": "Pune",
+    "branches": [
+      "Computer Engineering",
+      "Information Technology",
+      "Artificial Intelligence and Data Science",
+      "Electronics and Telecommunication"
+    ],
+    "official_website": "https://pict.edu",
+    "autonomous": true,
+    "status": "Private Unaided Autonomous",
+    "id": "6271"
+  },
+  "6276": {
+    "college_id": "WALCHAND_6276",
+    "college_code": "6276",
+    "college_name": "Walchand College of Engineering, Sangli",
+    "university": "Shivaji University",
+    "location": "Vishrambag, Sangli",
+    "cap_region": "Kolhapur",
+    "branches": [
+      "Computer Engineering",
+      "Information Technology",
+      "Electronics and Telecommunication",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Civil Engineering"
+    ],
+    "official_website": "https://www.walchandsangli.ac.in",
+    "autonomous": true,
+    "status": "Government-Aided Autonomous",
+    "id": "6276"
+  },
+  "3199": {
+    "college_id": "DJSCE_3199",
+    "college_code": "3199",
+    "college_name": "Dwarkadas J. Sanghvi College of Engineering (DJSCE), Mumbai",
+    "university": "Mumbai University",
+    "location": "Vile Parle West, Mumbai",
+    "cap_region": "Mumbai",
+    "branches": [
+      "Computer Engineering",
+      "Information Technology",
+      "Artificial Intelligence and Data Science",
+      "Artificial Intelligence and Machine Learning",
+      "Electronics and Telecommunication",
+      "Mechanical Engineering"
+    ],
+    "official_website": "https://www.djsce.ac.in",
+    "autonomous": true,
+    "status": "Private Unaided Autonomous",
+    "id": "3199"
+  },
+  "6175": {
+    "college_id": "PCCOE_6175",
+    "college_code": "6175",
+    "college_name": "Pimpri Chinchwad College of Engineering (PCCOE), Pune",
+    "university": "Savitribai Phule Pune University",
+    "location": "Nigdi, Pune",
+    "cap_region": "Pune",
+    "branches": [
+      "Computer Engineering",
+      "Information Technology",
+      "Artificial Intelligence and Machine Learning",
+      "Electronics and Telecommunication",
+      "Mechanical Engineering",
+      "Civil Engineering"
+    ],
+    "official_website": "https://www.pccoepune.com",
+    "autonomous": true,
+    "status": "Private Unaided Autonomous",
+    "id": "6175"
+  },
+  "6284": {
+    "college_id": "VIT_6284",
+    "college_code": "6284",
+    "college_name": "Vishwakarma Institute of Technology (VIT), Pune",
+    "university": "Savitribai Phule Pune University",
+    "location": "Bibwewadi, Pune",
+    "cap_region": "Pune",
+    "branches": [
+      "Computer Engineering",
+      "Information Technology",
+      "Artificial Intelligence and Data Science",
+      "Artificial Intelligence and Machine Learning",
+      "Electronics and Telecommunication",
+      "Mechanical Engineering",
+      "Chemical Engineering"
+    ],
+    "official_website": "https://www.vit.edu",
+    "autonomous": true,
+    "status": "Private Unaided Autonomous",
+    "id": "6284"
+  },
+  "6273": {
+    "college_id": "CUMMINS_6273",
+    "college_code": "6273",
+    "college_name": "MKSSS's Cummins College of Engineering for Women, Pune",
+    "university": "Savitribai Phule Pune University",
+    "location": "Karvenagar, Pune",
+    "cap_region": "Pune",
+    "branches": [
+      "Computer Engineering",
+      "Information Technology",
+      "Artificial Intelligence and Data Science",
+      "Electronics and Telecommunication",
+      "Mechanical Engineering"
+    ],
+    "official_website": "https://www.cumminscollege.org",
+    "autonomous": true,
+    "status": "Women's Autonomous Institution",
+    "id": "6273"
+  },
+  "6007": {
+    "college_id": "GCOE_KARAD_6007",
+    "college_code": "6007",
+    "college_name": "Government College of Engineering, Karad",
+    "university": "Shivaji University",
+    "location": "Vidyanagar, Karad",
+    "cap_region": "Kolhapur",
+    "branches": [
+      "Computer Engineering",
+      "Information Technology",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Civil Engineering"
+    ],
+    "official_website": "https://www.gcekarad.ac.in",
+    "autonomous": true,
+    "status": "Government Autonomous",
+    "id": "6007"
+  },
+  "1002": {
+    "college_id": "GCOE_AMRAVATI_1002",
+    "college_code": "1002",
+    "college_name": "Government College of Engineering, Amravati",
+    "university": "Sant Gadge Baba Amravati University",
+    "location": "Kathora Naka, Amravati",
+    "cap_region": "Amravati",
+    "branches": [
+      "Computer Engineering",
+      "Information Technology",
+      "Electronics and Telecommunication",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Civil Engineering"
+    ],
+    "official_website": "https://www.gcoea.ac.in",
+    "autonomous": true,
+    "status": "Government Autonomous",
+    "id": "1002"
+  },
+  "2008": {
+    "college_id": "GCOE_CS_2008",
+    "college_code": "2008",
+    "college_name": "Government College of Engineering, Chhatrapati Sambhajinagar",
+    "university": "Dr. Babasaheb Ambedkar Marathwada University",
+    "location": "Station Road, Chhatrapati Sambhajinagar",
+    "cap_region": "Chhatrapati Sambhajinagar",
+    "branches": [
+      "Computer Engineering",
+      "Information Technology",
+      "Electronics and Telecommunication",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Civil Engineering"
+    ],
+    "official_website": "https://geca.ac.in",
+    "autonomous": true,
+    "status": "Government Autonomous",
+    "id": "2008"
+  },
+  "4115": {
+    "college_id": "RCOEM_4115",
+    "college_code": "4115",
+    "college_name": "Shri Ramdeobaba College of Engineering and Management, Nagpur",
+    "university": "Rashtrasant Tukadoji Maharaj Nagpur University",
+    "location": "Katol Road, Nagpur",
+    "cap_region": "Nagpur",
+    "branches": [
+      "Computer Engineering",
+      "Information Technology",
+      "Artificial Intelligence and Machine Learning",
+      "Electronics and Telecommunication",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Civil Engineering"
+    ],
+    "official_website": "https://www.rknec.edu",
+    "autonomous": true,
+    "status": "Private Unaided Autonomous",
+    "id": "4115"
+  },
+  "5121": {
+    "college_id": "KKWAGH_5121",
+    "college_code": "5121",
+    "college_name": "K. K. Wagh Institute of Engineering Education and Research, Nashik",
+    "university": "Savitribai Phule Pune University",
+    "location": "Amrutdham, Panchavati, Nashik",
+    "cap_region": "Nashik",
+    "branches": [
+      "Computer Engineering",
+      "Information Technology",
+      "Artificial Intelligence and Data Science",
+      "Electronics and Telecommunication",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Civil Engineering",
+      "Chemical Engineering"
+    ],
+    "official_website": "https://engg.kkwagh.edu.in",
+    "autonomous": true,
+    "status": "Private Unaided Autonomous",
+    "id": "5121"
+  }
+}
